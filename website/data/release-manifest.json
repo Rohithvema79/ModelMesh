@@ -1,0 +1,167 @@
+{
+  "format": 1,
+  "product": "ModelMesh",
+  "version": "0.1.0-alpha.1",
+  "protocol": 1,
+  "stateFormat": 1,
+  "status": "local-prerelease",
+  "billing": "subscription-only",
+  "runtimeRequirements": {
+    "node": ">=24",
+    "npm": "included with supported Node.js distributions",
+    "git": "required for project workspaces"
+  },
+  "platforms": {
+    "supported": [
+      "win32",
+      "linux",
+      "darwin"
+    ],
+    "validationEvidence": "documentation in the Phase 6 release report"
+  },
+  "execution": {
+    "minimumEligibleSubscriptions": 2,
+    "singleAgentRequiresConsent": true,
+    "automaticApiFallback": false,
+    "defaultMode": "user-mediated",
+    "automaticSubscriptionCrossProvider": "unverified"
+  },
+  "installation": {
+    "kind": "offline-local",
+    "entry": "installers/modelmesh-install.mjs",
+    "instructions": "documentation/INSTALL.md",
+    "developmentEntrySha256": "eac1a1925e9ee3c5c3d819a755f170124007120c914bdd031190ff7c9dbe92ee",
+    "bundle": "installers/modelmesh-0.1.0-alpha.1-offline.tgz",
+    "windowsSetup": "installers/ModelMesh-Setup.exe"
+  },
+  "limitations": [
+    "Claude subscription live validation pending",
+    "Provider commercial authorization pending",
+    "Native automatic cross-provider subscription execution unverified",
+    "No public download locations assigned"
+  ],
+  "artifacts": [
+    {
+      "kind": "runtime",
+      "file": "runtime/modelmesh-0.1.0-alpha.1.tgz",
+      "bytes": 8387253,
+      "sha256": "d91644ce51371df6cbab15349f90e0a113b399dab5a1b680dddc448a223fa274",
+      "name": "modelmesh",
+      "version": "0.1.0-alpha.1"
+    },
+    {
+      "kind": "skill",
+      "file": "skills/codex/modelmesh-codex-0.1.0-alpha.1.tgz",
+      "bytes": 4230,
+      "sha256": "4d5949ead4d21c90dda7a9f1f606b54fe33b53ca511d74b2e55b487b8b0c1d79",
+      "provider": "codex",
+      "name": "modelmesh-delegate",
+      "version": "0.1.0-alpha.1",
+      "protocol": 1,
+      "runtimeVersion": "0.1.0-alpha.1",
+      "sourceSha256": "5e5d4ed41089e528389f5bf43fb768a0576a4a9275edf6217613b9acb7702d60",
+      "sourceTextSha256": "c22dde86b02d5f2ebdbe0fa0bc5dbee8474b6c344b0841b5f9be566d8a6da765"
+    },
+    {
+      "kind": "skill",
+      "file": "skills/claude/modelmesh-claude-0.1.0-alpha.1.tgz",
+      "bytes": 4230,
+      "sha256": "6827d5068a69dbcd2b27d11f26940a9a08b9b88916fe78dee1797f6f6f5b56ea",
+      "provider": "claude",
+      "name": "modelmesh-delegate",
+      "version": "0.1.0-alpha.1",
+      "protocol": 1,
+      "runtimeVersion": "0.1.0-alpha.1",
+      "sourceSha256": "6fcc21bc77b241d0d1ff769986bb99f55616c34b3be97f5ed1287aff2ba4f0e9",
+      "sourceTextSha256": "198eec473a76f60c6896649577a334fb017138d85483190e3f0182160e2fd3db"
+    },
+    {
+      "kind": "installer",
+      "file": "installers/modelmesh-install.mjs",
+      "bytes": 16555,
+      "sha256": "b30212932157cf468418b050063b286a4a0ab6fa88f4f745fd0bea891338ec6a"
+    },
+    {
+      "kind": "installer",
+      "file": "installers/modelmesh.mjs",
+      "bytes": 1872,
+      "sha256": "7905818315011c34cc62c0231eb7ac432d1680e78085e2471382f5526ab37300"
+    },
+    {
+      "kind": "installer",
+      "file": "installers/release-lib.mjs",
+      "bytes": 8132,
+      "sha256": "3dcf0c95053c4b30e5af151867e28c4de3ad0701ea2b0c0593393f02dc06679b"
+    },
+    {
+      "kind": "installer",
+      "file": "installers/skill-ownership.mjs",
+      "bytes": 14157,
+      "sha256": "202e2964439ee9bde337f397a77463f8105c697c5cb85a2889bd6de70218b1c9"
+    },
+    {
+      "kind": "documentation",
+      "file": "documentation/INSTALL.md",
+      "bytes": 4335,
+      "sha256": "5ee2554432cde21ef7ba1c75d26ff824db8bf5b96cdeb1747424a584e0c626dd"
+    },
+    {
+      "kind": "documentation",
+      "file": "documentation/SKILL_WORKFLOW.md",
+      "bytes": 3525,
+      "sha256": "60d315ac42577d91b085ecfd2b3f2302b9697845196d4e6bff20188b5b2a8d86"
+    },
+    {
+      "kind": "documentation",
+      "file": "documentation/SECURITY.md",
+      "bytes": 3678,
+      "sha256": "cf4e6b9703b09589aa6d4c6d532a1f5d6b1b92dcefcbd9be09184f296911e73d"
+    },
+    {
+      "kind": "documentation",
+      "file": "documentation/THIRD_PARTY_NOTICES.md",
+      "bytes": 1058,
+      "sha256": "6a01b993a307f336bb34a917639ce7d2fd8681f9d636384eb1ee585b0f45f488"
+    },
+    {
+      "kind": "documentation",
+      "file": "documentation/PROVIDER_COMPATIBILITY.md",
+      "bytes": 7961,
+      "sha256": "f60faf81605dfdff2fdfe0d6ef6ddc89169f4b3cbae7ca04004292ecda979ef6"
+    },
+    {
+      "kind": "documentation",
+      "file": "documentation/DEVELOPMENT.md",
+      "bytes": 2122,
+      "sha256": "03e0c496eac3cc9b2bce492bc13f3a1721c6a4a216ae5d2c8dcc904df922b8df"
+    },
+    {
+      "kind": "documentation",
+      "file": "documentation/DEPENDENCIES.json",
+      "bytes": 1747,
+      "sha256": "512247b420221880c00032ccf0f7324d134b713302f0a8a454889bc24bab0c54"
+    },
+    {
+      "kind": "version",
+      "file": "VERSION",
+      "bytes": 14,
+      "sha256": "ed41d33f787456abe92ea03b820e4c832b1e2b9e6867242eaea03258bae8d119"
+    },
+    {
+      "kind": "offline-bundle",
+      "file": "installers/modelmesh-0.1.0-alpha.1-offline.tgz",
+      "bytes": 8416359,
+      "sha256": "719257c09511ca026e225c2134113023d87cf027315d26f98788bd0eef40a4e1"
+    },
+    {
+      "kind": "windows-setup",
+      "file": "installers/ModelMesh-Setup.exe",
+      "bytes": 8487424,
+      "sha256": "660224b7bb504a349bdab0cb73c331ac152ebb43d320b3bcd520834acd8035a5",
+      "platform": "win32",
+      "version": "0.1.0-alpha.1",
+      "signature": "unsigned",
+      "embeddedBundleSha256": "719257c09511ca026e225c2134113023d87cf027315d26f98788bd0eef40a4e1"
+    }
+  ]
+}

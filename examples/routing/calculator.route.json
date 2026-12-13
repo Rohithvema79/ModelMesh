@@ -1,0 +1,39 @@
+{
+  "task": {
+    "origin": "codex",
+    "type": "implementation",
+    "complexity": "medium",
+    "inputTokens": 8000,
+    "outputTokens": 2000,
+    "estimatedMinutes": 12
+  },
+  "profiles": [
+    {
+      "provider": "codex",
+      "billing": "subscription",
+      "contextCapacityTokens": 128000,
+      "tokensPerPercentagePoint": {
+        "fiveHour": 2000,
+        "weekly": 5000
+      }
+    },
+    {
+      "provider": "claude",
+      "model": "claude-sonnet-5-5",
+      "billing": "subscription",
+      "contextCapacityTokens": 200000,
+      "tokensPerPercentagePoint": {
+        "fiveHour": 3000,
+        "weekly": 7000
+      }
+    }
+  ],
+  "policy": {
+    "reserveFiveHourPercent": 15,
+    "reserveWeeklyPercent": 20,
+    "handoverTokens": 1200,
+    "handoverMinutes": 2,
+    "minimumBenefitMinutes": 3,
+    "minimumBenefitPercent": 10
+  }
+}

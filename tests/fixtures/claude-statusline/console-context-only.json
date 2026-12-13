@@ -1,0 +1,34 @@
+{
+  "kind": "simulated_claude_subscription",
+  "observedAt": "2026-12-12T08:00:00.000Z",
+  "statusLine": {
+    "model": {
+      "id": "claude-sonnet-5-5"
+    },
+    "context_window": {
+      "total_input_tokens": 18000,
+      "total_output_tokens": 540,
+      "context_window_size": 200000,
+      "used_percentage": 10.1,
+      "remaining_percentage": 89.9,
+      "current_usage": {
+        "input_tokens": 280,
+        "output_tokens": 540,
+        "cache_creation_input_tokens": 320,
+        "cache_read_input_tokens": 17400
+      }
+    },
+    "cost": {
+      "total_cost_usd": 0.02
+    },
+    "rate_limits": {
+      "spend_limit": {
+        "used_percentage": 62.8,
+        "resets_at": 1798704000,
+        "used_usd": 314.12,
+        "limit_usd": 500,
+        "period": "monthly"
+      }
+    }
+  }
+}

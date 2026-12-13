@@ -1,0 +1,48 @@
+{
+  "name": "modelmesh-website",
+  "version": "0.1.0",
+  "description": "Local-first ModelMesh product website",
+  "scripts": {
+    "test": "npm run test:components && npm run test:browser",
+    "dev": "node scripts/serve.mjs dev",
+    "start": "node scripts/serve.mjs start",
+    "build": "next build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test:components": "tsx --test tests/*.test.ts",
+    "test:browser": "playwright test",
+    "sync:release": "node scripts/sync-release.mjs",
+    "check:release": "node scripts/sync-release.mjs --check",
+    "sync:planner": "node scripts/bundle-planner.mjs"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "private": true,
+  "dependencies": {
+    "geist": "^1.10.0",
+    "lucide-react": "^1.91.0",
+    "motion": "^15.0.2",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.0",
+    "@tailwindcss/postcss": "^4.3.3",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.1",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3"
+  }
+}

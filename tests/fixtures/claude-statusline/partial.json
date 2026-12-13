@@ -1,0 +1,25 @@
+{
+  "kind": "simulated_claude_subscription",
+  "observedAt": "2026-12-12T08:00:00.000Z",
+  "statusLine": {
+    "model": {
+      "id": "claude-sonnet-5-5"
+    },
+    "context_window": {
+      "context_window_size": 200000,
+      "used_percentage": null,
+      "remaining_percentage": null,
+      "current_usage": null
+    },
+    "rate_limits": {
+      "five_hour": {
+        "used_percentage": 95.3,
+        "resets_at": 1797064200
+      },
+      "seven_day": {
+        "used_percentage": null,
+        "resets_at": 1797321600
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.modelmesh/
+coverage/
+*.tgz
+.env
+.env.*
+.vercel/
+/.deployment/
+*.sqlite
+*.sqlite-*
+/release/installers/*.exe

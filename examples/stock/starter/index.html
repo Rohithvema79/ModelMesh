@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stock Observation</title>
+<style>
+  :root { font: 16px/1.5 "Geist", Inter, system-ui, sans-serif; color: #142923; background: #f2f4ed; }
+  body { margin: 0; } main { max-width: 800px; margin: 0 auto; padding: 60px 24px; }
+  header { padding-bottom: 24px; border-bottom: 1px solid #b3c3b8; } h1 { font-size: clamp(2.5rem, 7vw, 4rem); line-height: 1.05; letter-spacing: -.05em; margin: 10px 0; }
+  p { color: #40594e; } .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; padding: 26px 0; }
+  label { display: grid; gap: 6px; } input, button { font: inherit; padding: 8px 12px; border: 1px solid #8aa495; border-radius: 6px; background: white; color: inherit; }
+  button { cursor: pointer; } button[aria-pressed="true"] { background: #173d31; color: white; }
+  :focus-visible { outline: 3px solid #097858; outline-offset: 2px; }
+  ul { list-style: none; padding: 0; display: grid; gap: 12px; }
+  li { display: grid; grid-template-columns: 1fr auto; gap: 12px; padding: 16px; border: 1px solid #d1dbd0; background: #fbfcf9; border-radius: 8px; }
+  li strong, li span { display: block; } .price { font-variant-numeric: tabular-nums; font-weight: 650; text-align: right; }
+  .status { padding: 18px 0; }
+</style>
+<div id="root"></div>
+<script type="module" src="/src/browser.ts"></script>
+</html>

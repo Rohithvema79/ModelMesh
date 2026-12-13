@@ -1,0 +1,34 @@
+{
+  "kind": "simulated_claude_subscription",
+  "observedAt": "2026-12-12T08:00:00.000Z",
+  "rebase": true,
+  "statusLine": {
+    "model": {
+      "id": "claude-sonnet-5-5",
+      "display_name": "Claude Sonnet"
+    },
+    "context_window": {
+      "total_input_tokens": 34430,
+      "total_output_tokens": 1120,
+      "context_window_size": 200000,
+      "used_percentage": 19.3,
+      "remaining_percentage": 80.7,
+      "current_usage": {
+        "input_tokens": 1200,
+        "output_tokens": 1120,
+        "cache_creation_input_tokens": 2230,
+        "cache_read_input_tokens": 31000
+      }
+    },
+    "rate_limits": {
+      "five_hour": {
+        "used_percentage": 23.5,
+        "resets_at": 1797075000
+      },
+      "seven_day": {
+        "used_percentage": 41.2,
+        "resets_at": 1797494400
+      }
+    }
+  }
+}

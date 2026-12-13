@@ -1,0 +1,12 @@
+tests/
+test-results/
+playwright-report/
+.next*/
+node_modules/
+screenshots/
+.env
+.env.*
+*.exe
+*.tgz
+*.sqlite*
+
